@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Poids produits par le notebook (adaptateur ~74 Mo, modèle fusionné ~6 Go)
+sorties/
+checkpoints/
+
+# Notebook de démonstration du cours (fourni par le professeur, non inclus)
+fine_tuning_v1.ipynb
+ressources/

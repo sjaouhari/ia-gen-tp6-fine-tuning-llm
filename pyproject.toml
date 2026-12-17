@@ -1,0 +1,15 @@
+[project]
+name = "ia-gen-tp6-fine-tuning-llm"
+version = "0.1.0"
+description = "AP6 — Fine-tuning LoRA de Qwen2.5-1.5B-Instruct pour classer des tâches (sortie JSON)"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "accelerate==1.16.0",
+    "datasets==5.2.0",
+    "matplotlib==3.11.2",
+    "peft==0.22.0",
+    "torch==2.15.0",
+    "transformers==5.27.1",
+    "trl==1.20.0",
+]
