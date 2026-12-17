@@ -10,3 +10,6 @@ checkpoints/
 # Notebook de démonstration du cours (fourni par le professeur, non inclus)
 fine_tuning_v1.ipynb
 ressources/
+
+# Archive créée par la dernière cellule (même contenu que resultats/)
+resultats.zip
